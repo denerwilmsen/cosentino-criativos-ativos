@@ -1,7 +1,33 @@
 {
-  "updatedAt": "2026-11-23T08:25:22.454262-03:00",
-  "total": 5,
+  "updatedAt": "2026-11-26T08:21:53.057435-03:00",
+  "total": 9,
   "creatives": [
+    {
+      "id": "120254035637140319",
+      "name": "AD073[VD] - VILA PROGRESSO",
+      "campaign": "[V4] [REC] [VILA PROGRESSO]",
+      "adset": "[META] [H/M] [24/64] [VILA PROGRESSO 5KM] [ATUAL]",
+      "category": "engajamento",
+      "objective": "OUTCOME_AWARENESS",
+      "image": "media/120254035637140319-poster.jpg",
+      "video": null,
+      "mediaType": "video",
+      "videoExternal": "https://www.facebook.com/watch/?v=1858548188481500",
+      "mediaResolutionVersion": 2,
+      "updatedAt": "2026-11-25T16:44:21-0400",
+      "metrics": {
+        "impressions": 7140,
+        "reach": 5605,
+        "clicks": 8,
+        "spend": 10.56,
+        "results": 565.0,
+        "resultAction": "post_engagement",
+        "resultLabel": "Engajamentos",
+        "cpm": 1.4789915966386555,
+        "ctr": 0.11204481792717087,
+        "cpa": 0.018690265486725664
+      }
+    },
     {
       "id": "120253727998470319",
       "name": "AD072[VD] - INDIQUE E GANHE",
@@ -16,16 +42,16 @@
       "mediaResolutionVersion": 2,
       "updatedAt": "2026-11-06T17:19:51-0400",
       "metrics": {
-        "impressions": 12964,
-        "reach": 7923,
-        "clicks": 206,
-        "spend": 78.22,
-        "results": 1618.0,
+        "impressions": 14921,
+        "reach": 8967,
+        "clicks": 240,
+        "spend": 90.73,
+        "results": 1880.0,
         "resultAction": "post_engagement",
         "resultLabel": "Engajamentos",
-        "cpm": 6.03363159518667,
-        "ctr": 1.5890157358839865,
-        "cpa": 0.04834363411619283
+        "cpm": 6.0806916426512965,
+        "ctr": 1.608471282085651,
+        "cpa": 0.04826063829787234
       }
     },
     {
@@ -42,16 +68,16 @@
       "mediaResolutionVersion": 2,
       "updatedAt": "2026-11-06T17:17:03-0400",
       "metrics": {
-        "impressions": 25679,
-        "reach": 14296,
-        "clicks": 412,
-        "spend": 161.17,
-        "results": 2464.0,
+        "impressions": 28499,
+        "reach": 15518,
+        "clicks": 436,
+        "spend": 175.63,
+        "results": 2625.0,
         "resultAction": "post_engagement",
         "resultLabel": "Engajamentos",
-        "cpm": 6.2763347482378595,
-        "ctr": 1.6044238482806963,
-        "cpa": 0.06540990259740259
+        "cpm": 6.162672374469279,
+        "ctr": 1.5298782413418015,
+        "cpa": 0.06690666666666667
       }
     },
     {
@@ -68,16 +94,94 @@
       "mediaResolutionVersion": 2,
       "updatedAt": "2026-11-06T17:14:42-0400",
       "metrics": {
-        "impressions": 72473,
-        "reach": 27716,
-        "clicks": 1457,
-        "spend": 525.98,
-        "results": 9539.0,
+        "impressions": 87460,
+        "reach": 31099,
+        "clicks": 1737,
+        "spend": 633.34,
+        "results": 11391.0,
         "resultAction": "post_engagement",
         "resultLabel": "Engajamentos",
-        "cpm": 7.257599381838753,
-        "ctr": 2.0104038745463826,
-        "cpa": 0.05513995177691582
+        "cpm": 7.241481820260691,
+        "ctr": 1.9860507660644866,
+        "cpa": 0.055600035115442016
+      }
+    },
+    {
+      "id": "120254033959650319",
+      "name": "AD076[VD] - COSENTINO",
+      "campaign": "[V4] [LEAD] [ONGOING] [WHATSAPP] [VENDA]",
+      "adset": "05 [META] [H/M] [24/64] [PRIMAVERA DO LESTE + 60KM] [ABERTO] [ISABELA]",
+      "category": "venda",
+      "objective": "OUTCOME_LEADS",
+      "image": "media/120254033959650319-poster.jpg",
+      "video": null,
+      "mediaType": "video",
+      "videoExternal": "https://www.facebook.com/watch/?v=1861485161536053",
+      "mediaResolutionVersion": 2,
+      "updatedAt": "2026-11-25T13:54:15-0400",
+      "metrics": {
+        "impressions": 203,
+        "reach": 140,
+        "clicks": 2,
+        "spend": 6.34,
+        "results": 0,
+        "resultAction": "onsite_conversion.messaging_conversation_started_7d",
+        "resultLabel": "Conversas por mensagem iniciadas",
+        "cpm": 31.23152709359606,
+        "ctr": 0.9852216748768473,
+        "cpa": null
+      }
+    },
+    {
+      "id": "120254033924930319",
+      "name": "AD075[VD] - CRIS JARDIM EUROPA",
+      "campaign": "[V4] [LEAD] [ONGOING] [WHATSAPP] [VENDA]",
+      "adset": "05 [META] [H/M] [24/64] [PRIMAVERA DO LESTE + 60KM] [ABERTO] [CRIS DUTRA]",
+      "category": "venda",
+      "objective": "OUTCOME_LEADS",
+      "image": "media/120254033924930319-poster.jpg",
+      "video": null,
+      "mediaType": "video",
+      "videoExternal": "https://www.facebook.com/watch/?v=29563712063225157",
+      "mediaResolutionVersion": 2,
+      "updatedAt": "2026-11-25T13:46:31-0400",
+      "metrics": {
+        "impressions": 260,
+        "reach": 216,
+        "clicks": 2,
+        "spend": 4.25,
+        "results": 0,
+        "resultAction": "onsite_conversion.messaging_conversation_started_7d",
+        "resultLabel": "Conversas por mensagem iniciadas",
+        "cpm": 16.346153846153847,
+        "ctr": 0.7692307692307693,
+        "cpa": null
+      }
+    },
+    {
+      "id": "120254033900590319",
+      "name": "AD074[VD] - LURDES - JARDIM EUROPA V",
+      "campaign": "[V4] [LEAD] [ONGOING] [WHATSAPP] [VENDA]",
+      "adset": "05 [META] [H/M] [24/64] [PRIMAVERA DO LESTE + 60KM] [ABERTO] [LURDES]",
+      "category": "venda",
+      "objective": "OUTCOME_LEADS",
+      "image": "media/120254033900590319-poster.jpg",
+      "video": null,
+      "mediaType": "video",
+      "videoExternal": "https://www.facebook.com/watch/?v=1993841251573648",
+      "mediaResolutionVersion": 2,
+      "updatedAt": "2026-11-25T13:41:41-0400",
+      "metrics": {
+        "impressions": 269,
+        "reach": 234,
+        "clicks": 4,
+        "spend": 5.37,
+        "results": 1.0,
+        "resultAction": "onsite_conversion.messaging_conversation_started_7d",
+        "resultLabel": "Conversas por mensagem iniciadas",
+        "cpm": 19.96282527881041,
+        "ctr": 1.486988847583643,
+        "cpa": 5.37
       }
     },
     {
@@ -94,16 +198,16 @@
       "mediaResolutionVersion": 2,
       "updatedAt": "2026-11-06T11:00:54-0400",
       "metrics": {
-        "impressions": 1843,
-        "reach": 987,
-        "clicks": 57,
-        "spend": 38.23,
-        "results": 15.0,
+        "impressions": 2716,
+        "reach": 1374,
+        "clicks": 81,
+        "spend": 54.81,
+        "results": 17.0,
         "resultAction": "onsite_conversion.messaging_conversation_started_7d",
         "resultLabel": "Conversas por mensagem iniciadas",
-        "cpm": 20.743353228431904,
-        "ctr": 3.0927835051546393,
-        "cpa": 2.5486666666666666
+        "cpm": 20.18041237113402,
+        "ctr": 2.9823269513991164,
+        "cpa": 3.2241176470588235
       }
     },
     {
@@ -120,16 +224,16 @@
       "mediaResolutionVersion": 2,
       "updatedAt": "2026-11-06T11:00:41-0400",
       "metrics": {
-        "impressions": 11353,
-        "reach": 4487,
-        "clicks": 259,
-        "spend": 185.27,
-        "results": 35.0,
+        "impressions": 12783,
+        "reach": 4966,
+        "clicks": 288,
+        "spend": 211.8,
+        "results": 37.0,
         "resultAction": "onsite_conversion.messaging_conversation_started_7d",
         "resultLabel": "Conversas por mensagem iniciadas",
-        "cpm": 16.319034616400952,
-        "ctr": 2.281335329868757,
-        "cpa": 5.293428571428572
+        "cpm": 16.568880544473128,
+        "ctr": 2.252992255339122,
+        "cpa": 5.724324324324325
       }
     }
   ],
@@ -137,34 +241,36 @@
   "leadDefinition": "onsite_conversion.messaging_conversation_started_7d",
   "activeCampaignIds": [
     "120252502295580319",
-    "120253727788800319"
+    "120252708826430319",
+    "120253727788800319",
+    "120254000968560319"
   ],
   "metricsPeriod": {
     "label": "Mês atual",
     "dateStart": "2026-11-01",
-    "dateStop": "2026-11-23"
+    "dateStop": "2026-11-26"
   },
   "strategyMetrics": [
     {
       "category": "venda",
-      "spend": 0,
-      "leads": 0,
-      "cpl": null,
-      "campaigns": 0
+      "spend": 219.98,
+      "leads": 22.0,
+      "cpl": 10.0,
+      "campaigns": 1
     },
     {
       "category": "aluguel",
-      "spend": 223.5,
-      "leads": 50.0,
-      "cpl": 4.47,
+      "spend": 266.61,
+      "leads": 54.0,
+      "cpl": 4.94,
       "campaigns": 1
     },
     {
       "category": "engajamento",
-      "spend": 765.37,
+      "spend": 948.05,
       "leads": 3.0,
-      "cpl": 255.12,
-      "campaigns": 1
+      "cpl": 316.02,
+      "campaigns": 2
     }
   ],
   "campaignMetrics": [
@@ -172,43 +278,63 @@
       "campaignId": "120252502295580319",
       "campaign": "[V4] [LEAD] [ONGOING] [ALUGUEL] [WHATSAPP]",
       "category": "aluguel",
-      "spend": 223.5,
-      "leads": 50.0,
-      "cpl": 4.47,
+      "spend": 266.61,
+      "leads": 54.0,
+      "cpl": 4.94,
       "dateStart": "2026-11-01",
-      "dateStop": "2026-11-23"
+      "dateStop": "2026-11-26"
+    },
+    {
+      "campaignId": "120252708826430319",
+      "campaign": "[V4] [LEAD] [ONGOING] [WHATSAPP] [VENDA]",
+      "category": "venda",
+      "spend": 219.98,
+      "leads": 22.0,
+      "cpl": 10.0,
+      "dateStart": "2026-11-01",
+      "dateStop": "2026-11-26"
     },
     {
       "campaignId": "120253727788800319",
       "campaign": "[V4][TRÁFEGO][INDICOU GANHOU JARDIM EUROPA V][FORMULÁRIO GOOGLE]",
       "category": "engajamento",
-      "spend": 765.37,
+      "spend": 899.7,
       "leads": 3.0,
-      "cpl": 255.12,
+      "cpl": 299.9,
       "dateStart": "2026-11-01",
-      "dateStop": "2026-11-23"
+      "dateStop": "2026-11-26"
+    },
+    {
+      "campaignId": "120254000968560319",
+      "campaign": "[V4] [REC] [VILA PROGRESSO]",
+      "category": "engajamento",
+      "spend": 48.35,
+      "leads": 0,
+      "cpl": null,
+      "dateStart": "2026-11-01",
+      "dateStop": "2026-11-26"
     }
   ],
   "google": {
-    "updatedAt": "2026-11-23T08:25:28.519906-03:00",
+    "updatedAt": "2026-11-26T08:22:07.950228-03:00",
     "source": "Google Ads API",
     "status": "ok",
     "metricsPeriod": {
       "dateStart": "2026-11-01",
-      "dateStop": "2026-11-23"
+      "dateStop": "2026-11-26"
     },
     "metricsScope": "all_campaigns",
     "leadDefinition": "Lead_Site_Form + LeadCompleto",
     "metrics": {
-      "spend": 852.891098,
-      "impressions": 7360,
-      "clicks": 1158,
-      "leads": 45.97615,
-      "mql": 13.0,
-      "siteForm": 32.97615,
-      "cpl": 18.550728975784185,
-      "cpc": 0.7365208100172712,
-      "ctr": 15.733695652173912
+      "spend": 949.726208,
+      "impressions": 8251,
+      "clicks": 1308,
+      "leads": 51.966125,
+      "mql": 15.0,
+      "siteForm": 36.966125,
+      "cpl": 18.275871214180395,
+      "cpc": 0.7260903730886851,
+      "ctr": 15.852623924372804
     },
     "campaigns": [
       {
@@ -2473,52 +2599,6 @@
         "showName": false
       },
       {
-        "id": "313132895867",
-        "kind": "image",
-        "name": "Recurso visual",
-        "text": "",
-        "image": "media/google-313132895867.jpg",
-        "width": "376",
-        "height": "376",
-        "youtubeId": null,
-        "active": true,
-        "placements": [
-          {
-            "campaignId": "22770904798",
-            "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
-            "channel": "SEARCH",
-            "group": "Core - Aluguel",
-            "groupId": "186057437733",
-            "role": "AD_IMAGE"
-          }
-        ],
-        "source": "AUTOMATICALLY_CREATED",
-        "showName": false
-      },
-      {
-        "id": "313132895873",
-        "kind": "image",
-        "name": "Recurso visual",
-        "text": "",
-        "image": "media/google-313132895873.jpg",
-        "width": "376",
-        "height": "376",
-        "youtubeId": null,
-        "active": true,
-        "placements": [
-          {
-            "campaignId": "22770904798",
-            "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
-            "channel": "SEARCH",
-            "group": "Core - Aluguel",
-            "groupId": "186057437733",
-            "role": "AD_IMAGE"
-          }
-        ],
-        "source": "AUTOMATICALLY_CREATED",
-        "showName": false
-      },
-      {
         "id": "313132895900",
         "kind": "image",
         "name": "Recurso visual",
@@ -2560,91 +2640,6 @@
         "youtubeId": null,
         "active": true,
         "placements": [
-          {
-            "campaignId": "22770904798",
-            "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
-            "channel": "SEARCH",
-            "group": "Core - Aluguel",
-            "groupId": "186057437733",
-            "role": "AD_IMAGE"
-          }
-        ],
-        "source": "AUTOMATICALLY_CREATED",
-        "showName": false
-      },
-      {
-        "id": "352090650007",
-        "kind": "image",
-        "name": "Recurso visual",
-        "text": "",
-        "image": "media/google-352090650007.jpg",
-        "width": "488",
-        "height": "488",
-        "youtubeId": null,
-        "active": true,
-        "placements": [
-          {
-            "campaignId": "22770904798",
-            "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
-            "channel": "SEARCH",
-            "group": "Core - Aluguel",
-            "groupId": "186057437733",
-            "role": "AD_IMAGE"
-          }
-        ],
-        "source": "AUTOMATICALLY_CREATED",
-        "showName": false
-      },
-      {
-        "id": "376056896581",
-        "kind": "image",
-        "name": "Recurso visual",
-        "text": "",
-        "image": "media/google-376056896581.jpg",
-        "width": "528",
-        "height": "528",
-        "youtubeId": null,
-        "active": true,
-        "placements": [
-          {
-            "campaignId": "22770904798",
-            "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
-            "channel": "SEARCH",
-            "group": "Core - Aluguel",
-            "groupId": "186057437733",
-            "role": "AD_IMAGE"
-          }
-        ],
-        "source": "AUTOMATICALLY_CREATED",
-        "showName": false
-      },
-      {
-        "id": "412434052896",
-        "kind": "image",
-        "name": "Recurso visual",
-        "text": "",
-        "image": "media/google-412434052896.jpg",
-        "width": "450",
-        "height": "450",
-        "youtubeId": null,
-        "active": true,
-        "placements": [
-          {
-            "campaignId": "22770904798",
-            "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
-            "channel": "SEARCH",
-            "group": "Core - Venda",
-            "groupId": "179050482901",
-            "role": "AD_IMAGE"
-          },
-          {
-            "campaignId": "22661530554",
-            "campaign": "[V4] [LEAD] [SEARCH] [INSTITUCIONAL]",
-            "channel": "SEARCH",
-            "group": "Grupo de anúncios 1",
-            "groupId": "180543226043",
-            "role": "AD_IMAGE"
-          },
           {
             "campaignId": "22770904798",
             "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
@@ -3809,6 +3804,20 @@
         "showName": false
       },
       {
+        "id": "293969137478",
+        "kind": "text",
+        "name": "Você quer sair do aluguel. Ou talvez queira investir",
+        "text": "Você quer sair do aluguel. Ou talvez queira investir",
+        "image": null,
+        "width": null,
+        "height": null,
+        "youtubeId": null,
+        "active": false,
+        "placements": [],
+        "source": "ADVERTISER",
+        "showName": false
+      },
+      {
         "id": "286674160380",
         "kind": "text",
         "name": "Imóveis Para Locação",
@@ -3837,17 +3846,17 @@
         "showName": false
       },
       {
-        "id": "293969137478",
+        "id": "243853793140",
         "kind": "text",
-        "name": "Você quer sair do aluguel. Ou talvez queira investir",
-        "text": "Você quer sair do aluguel. Ou talvez queira investir",
+        "name": "Cosentino Incorporadora",
+        "text": "Cosentino Incorporadora",
         "image": null,
         "width": null,
         "height": null,
         "youtubeId": null,
         "active": false,
         "placements": [],
-        "source": "ADVERTISER",
+        "source": "AUTOMATICALLY_CREATED",
         "showName": false
       },
       {
@@ -3893,20 +3902,6 @@
         "showName": false
       },
       {
-        "id": "243853793140",
-        "kind": "text",
-        "name": "Cosentino Incorporadora",
-        "text": "Cosentino Incorporadora",
-        "image": null,
-        "width": null,
-        "height": null,
-        "youtubeId": null,
-        "active": false,
-        "placements": [],
-        "source": "AUTOMATICALLY_CREATED",
-        "showName": false
-      },
-      {
         "id": "259793708790",
         "kind": "text",
         "name": "Casas prontas para morar e terrenos com condições diferenciadas",
@@ -3921,10 +3916,24 @@
         "showName": false
       },
       {
-        "id": "259799362140",
+        "id": "245844105707",
         "kind": "text",
-        "name": "Imóveis bem localizados",
-        "text": "Imóveis bem localizados",
+        "name": "Entre Em Contato",
+        "text": "Entre Em Contato",
+        "image": null,
+        "width": null,
+        "height": null,
+        "youtubeId": null,
+        "active": false,
+        "placements": [],
+        "source": "ADVERTISER",
+        "showName": false
+      },
+      {
+        "id": "245844105704",
+        "kind": "text",
+        "name": "Compre Seu Imóvel Novo Conosco",
+        "text": "Compre Seu Imóvel Novo Conosco",
         "image": null,
         "width": null,
         "height": null,
@@ -3991,10 +4000,10 @@
         "showName": false
       },
       {
-        "id": "245844105707",
+        "id": "259799362140",
         "kind": "text",
-        "name": "Entre Em Contato",
-        "text": "Entre Em Contato",
+        "name": "Imóveis bem localizados",
+        "text": "Imóveis bem localizados",
         "image": null,
         "width": null,
         "height": null,
@@ -4097,7 +4106,7 @@
         "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
         "group": "Core - Venda",
         "rank": 1,
-        "impressions": 64,
+        "impressions": 68,
         "period": "month",
         "components": [
           {
@@ -4117,7 +4126,7 @@
         "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
         "group": "Core - Venda",
         "rank": 2,
-        "impressions": 31,
+        "impressions": 32,
         "period": "month",
         "components": [
           {
@@ -4137,7 +4146,7 @@
         "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
         "group": "Core - Venda",
         "rank": 1,
-        "impressions": 19,
+        "impressions": 20,
         "period": "month",
         "components": [
           {
@@ -4157,7 +4166,7 @@
         "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
         "group": "Core - Aluguel",
         "rank": 1,
-        "impressions": 13,
+        "impressions": 14,
         "period": "month",
         "components": [
           {
@@ -4177,7 +4186,7 @@
         "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
         "group": "Core - Venda",
         "rank": 3,
-        "impressions": 11,
+        "impressions": 13,
         "period": "month",
         "components": [
           {
@@ -4187,6 +4196,34 @@
           {
             "assetId": "287143269138",
             "role": "DESCRIPTION_1"
+          }
+        ]
+      },
+      {
+        "id": "rsa-762710483006-2",
+        "channel": "SEARCH",
+        "campaignId": "22770904798",
+        "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
+        "group": "Core - Venda",
+        "rank": 2,
+        "impressions": 7,
+        "period": "month",
+        "components": [
+          {
+            "assetId": "293969137478",
+            "role": "HEADLINE_1"
+          },
+          {
+            "assetId": "287049927734",
+            "role": "DESCRIPTION_1"
+          },
+          {
+            "assetId": "242843430090",
+            "role": "BUSINESS_NAME"
+          },
+          {
+            "assetId": "258700200509",
+            "role": "AD_IMAGE"
           }
         ]
       },
@@ -4219,21 +4256,21 @@
         ]
       },
       {
-        "id": "rsa-762710483006-2",
+        "id": "rsa-763146246863-1",
         "channel": "SEARCH",
-        "campaignId": "22770904798",
-        "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
-        "group": "Core - Venda",
-        "rank": 2,
+        "campaignId": "22661530554",
+        "campaign": "[V4] [LEAD] [SEARCH] [INSTITUCIONAL]",
+        "group": "Grupo de anúncios 1",
+        "rank": 1,
         "impressions": 6,
         "period": "month",
         "components": [
           {
-            "assetId": "293969137478",
+            "assetId": "243853793140",
             "role": "HEADLINE_1"
           },
           {
-            "assetId": "287049927734",
+            "assetId": "433927700541",
             "role": "DESCRIPTION_1"
           },
           {
@@ -4241,7 +4278,11 @@
             "role": "BUSINESS_NAME"
           },
           {
-            "assetId": "258700200509",
+            "assetId": "245843818334",
+            "role": "AD_IMAGE"
+          },
+          {
+            "assetId": "245916037759",
             "role": "AD_IMAGE"
           }
         ]
@@ -4263,6 +4304,34 @@
           {
             "assetId": "287143269138",
             "role": "DESCRIPTION_1"
+          }
+        ]
+      },
+      {
+        "id": "rsa-763147410668-5",
+        "channel": "SEARCH",
+        "campaignId": "22770904798",
+        "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
+        "group": "Core - Venda",
+        "rank": 5,
+        "impressions": 5,
+        "period": "month",
+        "components": [
+          {
+            "assetId": "242803276006",
+            "role": "HEADLINE_1"
+          },
+          {
+            "assetId": "242803276000",
+            "role": "HEADLINE_2"
+          },
+          {
+            "assetId": "287143269138",
+            "role": "DESCRIPTION_1"
+          },
+          {
+            "assetId": "258700200509",
+            "role": "AD_IMAGE"
           }
         ]
       },
@@ -4413,48 +4482,12 @@
         "period": "month",
         "components": [
           {
-            "assetId": "258701806334",
+            "assetId": "287143269135",
             "role": "HEADLINE_1"
-          },
-          {
-            "assetId": "243853786162",
-            "role": "HEADLINE_2"
           },
           {
             "assetId": "287049927734",
             "role": "DESCRIPTION_1"
-          },
-          {
-            "assetId": "258700200509",
-            "role": "AD_IMAGE"
-          }
-        ]
-      },
-      {
-        "id": "rsa-763147410668-5",
-        "channel": "SEARCH",
-        "campaignId": "22770904798",
-        "campaign": "[V4] [LEAD] [SEARCH] [VENDAS/CONCORRENTES]",
-        "group": "Core - Venda",
-        "rank": 5,
-        "impressions": 4,
-        "period": "month",
-        "components": [
-          {
-            "assetId": "242803276006",
-            "role": "HEADLINE_1"
-          },
-          {
-            "assetId": "242803276000",
-            "role": "HEADLINE_2"
-          },
-          {
-            "assetId": "287143269138",
-            "role": "DESCRIPTION_1"
-          },
-          {
-            "assetId": "258700200509",
-            "role": "AD_IMAGE"
           }
         ]
       },
@@ -4469,36 +4502,32 @@
         "period": "month",
         "components": [
           {
-            "assetId": "243853793140",
+            "assetId": "298895094280",
             "role": "HEADLINE_1"
           },
           {
-            "assetId": "259793708790",
+            "assetId": "433843523266",
             "role": "DESCRIPTION_1"
           }
         ]
       },
       {
-        "id": "rsa-763146246863-1",
+        "id": "rsa-757813810255-2",
         "channel": "SEARCH",
         "campaignId": "22661530554",
         "campaign": "[V4] [LEAD] [SEARCH] [INSTITUCIONAL]",
         "group": "Grupo de anúncios 1",
-        "rank": 1,
+        "rank": 2,
         "impressions": 3,
         "period": "month",
         "components": [
           {
-            "assetId": "243853786162",
+            "assetId": "293969137478",
             "role": "HEADLINE_1"
           },
           {
-            "assetId": "433927700541",
+            "assetId": "433843523266",
             "role": "DESCRIPTION_1"
-          },
-          {
-            "assetId": "242843430090",
-            "role": "BUSINESS_NAME"
           },
           {
             "assetId": "245843818334",
@@ -4507,6 +4536,26 @@
           {
             "assetId": "245916037759",
             "role": "AD_IMAGE"
+          }
+        ]
+      },
+      {
+        "id": "rsa-757813810255-3",
+        "channel": "SEARCH",
+        "campaignId": "22661530554",
+        "campaign": "[V4] [LEAD] [SEARCH] [INSTITUCIONAL]",
+        "group": "Grupo de anúncios 1",
+        "rank": 3,
+        "impressions": 3,
+        "period": "month",
+        "components": [
+          {
+            "assetId": "243853793140",
+            "role": "HEADLINE_1"
+          },
+          {
+            "assetId": "259793708790",
+            "role": "DESCRIPTION_1"
           }
         ]
       },
@@ -4521,7 +4570,7 @@
         "period": "month",
         "components": [
           {
-            "assetId": "242803276024",
+            "assetId": "243853786162",
             "role": "HEADLINE_1"
           },
           {
@@ -4553,7 +4602,7 @@
         "period": "month",
         "components": [
           {
-            "assetId": "260769246351",
+            "assetId": "242803276006",
             "role": "HEADLINE_1"
           },
           {
@@ -4565,12 +4614,24 @@
             "role": "BUSINESS_NAME"
           },
           {
+            "assetId": "287942219833",
+            "role": "SITELINK"
+          },
+          {
             "assetId": "245843818334",
             "role": "AD_IMAGE"
           },
           {
             "assetId": "245916037759",
             "role": "AD_IMAGE"
+          },
+          {
+            "assetId": "245844105707",
+            "role": "HEADLINE_AS_SITELINK_POSITION_ONE"
+          },
+          {
+            "assetId": "242803276000",
+            "role": "HEADLINE_AS_SITELINK_POSITION_TWO"
           }
         ]
       },
@@ -4585,7 +4646,7 @@
         "period": "month",
         "components": [
           {
-            "assetId": "242803276030",
+            "assetId": "245844105704",
             "role": "HEADLINE_1"
           },
           {
@@ -4607,17 +4668,17 @@
         ]
       },
       {
-        "id": "rsa-757813810255-2",
+        "id": "rsa-763146246863-5",
         "channel": "SEARCH",
         "campaignId": "22661530554",
         "campaign": "[V4] [LEAD] [SEARCH] [INSTITUCIONAL]",
         "group": "Grupo de anúncios 1",
-        "rank": 2,
-        "impressions": 2,
+        "rank": 5,
+        "impressions": 3,
         "period": "month",
         "components": [
           {
-            "assetId": "242803276000",
+            "assetId": "242803276024",
             "role": "HEADLINE_1"
           },
           {
@@ -4635,26 +4696,6 @@
           {
             "assetId": "245916037759",
             "role": "AD_IMAGE"
-          }
-        ]
-      },
-      {
-        "id": "rsa-757813810255-3",
-        "channel": "SEARCH",
-        "campaignId": "22661530554",
-        "campaign": "[V4] [LEAD] [SEARCH] [INSTITUCIONAL]",
-        "group": "Grupo de anúncios 1",
-        "rank": 3,
-        "impressions": 2,
-        "period": "month",
-        "components": [
-          {
-            "assetId": "298895094280",
-            "role": "HEADLINE_1"
-          },
-          {
-            "assetId": "433843523266",
-            "role": "DESCRIPTION_1"
           }
         ]
       },
@@ -4669,7 +4710,7 @@
         "period": "month",
         "components": [
           {
-            "assetId": "242803276006",
+            "assetId": "242803276000",
             "role": "HEADLINE_1"
           },
           {
@@ -4701,84 +4742,12 @@
         "period": "month",
         "components": [
           {
-            "assetId": "260769246351",
-            "role": "UNKNOWN"
-          },
-          {
-            "assetId": "242803276000",
-            "role": "HEADLINE_1"
-          },
-          {
-            "assetId": "242803276048",
-            "role": "DESCRIPTION_1"
-          },
-          {
-            "assetId": "242803276051",
-            "role": "DESCRIPTION_2"
-          },
-          {
-            "assetId": "242843430090",
-            "role": "BUSINESS_NAME"
-          },
-          {
-            "assetId": "259798355043",
-            "role": "SITELINK"
-          },
-          {
-            "assetId": "287942219833",
-            "role": "SITELINK"
-          },
-          {
-            "assetId": "259799362140",
-            "role": "CALLOUT"
-          },
-          {
-            "assetId": "259799362143",
-            "role": "CALLOUT"
-          },
-          {
-            "assetId": "259799362146",
-            "role": "CALLOUT"
-          },
-          {
-            "assetId": "259799362149",
-            "role": "CALLOUT"
-          },
-          {
-            "assetId": "259799362152",
-            "role": "CALLOUT"
-          },
-          {
-            "assetId": "258701806334",
-            "role": "DESCRIPTION_PREFIX"
-          },
-          {
-            "assetId": "245844105710",
-            "role": "HEADLINE_AS_SITELINK_POSITION_ONE"
-          }
-        ]
-      },
-      {
-        "id": "rsa-763146246863-5",
-        "channel": "SEARCH",
-        "campaignId": "22661530554",
-        "campaign": "[V4] [LEAD] [SEARCH] [INSTITUCIONAL]",
-        "group": "Grupo de anúncios 1",
-        "rank": 5,
-        "impressions": 2,
-        "period": "month",
-        "components": [
-          {
-            "assetId": "260769246351",
+            "assetId": "242803276006",
             "role": "HEADLINE_1"
           },
           {
             "assetId": "433927700541",
             "role": "DESCRIPTION_1"
-          },
-          {
-            "assetId": "242803276048",
-            "role": "DESCRIPTION_2"
           },
           {
             "assetId": "242843430090",
@@ -4791,10 +4760,6 @@
           {
             "assetId": "245916037759",
             "role": "AD_IMAGE"
-          },
-          {
-            "assetId": "245844105707",
-            "role": "DESCRIPTION_PREFIX"
           }
         ]
       },
